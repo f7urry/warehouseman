@@ -1,0 +1,23 @@
+{
+	"info": {
+		"_postman_id": "83844647-08e0-4cd5-a950-e65f04b78731",
+		"name": "Warehouseman",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29395956",
+		"_collection_link": "https://fluffle.postman.co/workspace/Warehouseman~8d08a223-c40b-4793-af84-d40947aa1347/collection/29395956-83844647-08e0-4cd5-a950-e65f04b78731?action=share&source=collection_link&creator=29395956"
+	},
+	"item": [
+		{
+			"name": "Item",
+			"item": []
+		},
+		{
+			"name": "Variant",
+			"item": []
+		},
+		{
+			"name": "Stock",
+			"item": []
+		}
+	]
+}
