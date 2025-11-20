@@ -3,8 +3,10 @@ package com.warehouseman.service.mapper;
 import com.warehouseman.domain.Item;
 import com.warehouseman.domain.Variant;
 import com.warehouseman.dto.response.ItemResponse;
+import com.warehouseman.dto.response.SellingResponse;
 import com.warehouseman.dto.response.VariantResponse;
 
+import java.math.BigDecimal;
 import java.util.List;
 
 public final class ItemMapper {
@@ -33,6 +35,18 @@ public final class ItemMapper {
             variant.getPrice(),
             variant.getQty(), 
             variant.getAttributes()
+        );
+    } 
+    public static SellingResponse toSellingResponse(Variant variant, BigDecimal total) {
+        Long itemId = variant.getItem() != null ? variant.getItem().getId() : null;
+        return new SellingResponse(
+            variant.getId(), 
+            itemId, 
+            variant.getName(), 
+            variant.getPrice(),
+            variant.getQty(), 
+            variant.getAttributes(),
+            total
         );
     }
 }
