@@ -14,7 +14,7 @@ public final class ItemMapper {
 
     public static ItemResponse toItemResponse(Item item) {
         List<VariantResponse> stocks = item.getVariants().stream()
-            .map(ItemMapper::toStockResponse)
+            .map(ItemMapper::toVariantResponse)
             .toList();
         return new ItemResponse(
             item.getId(),
@@ -24,7 +24,7 @@ public final class ItemMapper {
         );
     }
 
-    public static VariantResponse toStockResponse(Variant variant) {
+    public static VariantResponse toVariantResponse(Variant variant) {
         Long itemId = variant.getItem() != null ? variant.getItem().getId() : null;
         return new VariantResponse(
             variant.getId(), 
